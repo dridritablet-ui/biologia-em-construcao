@@ -1,0 +1,23 @@
+BIOLOGIA EM CONSTRUÇÃO
+
+Conteúdo: 24 módulos e 144 assuntos.
+
+Recursos:
+- Início com painel de progresso
+- Cronograma com busca e filtros
+- Aulas-guia com pergunta central, conceitos, pontos para lembrar e questões
+- Linha do tempo da história da Biologia
+- Meu caderno com anotações
+- Revisão e acompanhamento
+- Biblioteca com livros, cursos, artigos científicos e fontes de dados
+
+PUBLICAÇÃO
+1. Extraia este ZIP.
+2. No repositório, clique em Add file > Upload files.
+3. Envie os sete arquivos para a raiz: index.html, styles.css, data.js, lessons.js, library.js, timeline.js e app.js.
+4. Clique em Commit changes.
+5. Abra Settings > Pages e selecione Deploy from a branch, main e /(root), se ainda não estiver configurado.
+6. Aguarde a publicação.
+
+O progresso e as anotações ficam salvos no navegador/dispositivo utilizado.
+As aulas são guias iniciais de estudo. Para aprofundar, consulte as referências da biblioteca e materiais científicos.
